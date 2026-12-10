@@ -330,8 +330,6 @@ footer {
    Om mig
    ========================================================= */
 
-
-
 /* Færdigheder start (kort) */
 .skill-cards {
     background-color: var(--color-bg-alt);
@@ -377,7 +375,7 @@ footer {
 }
 /* Færdigheder slut (kort) */
 
-/* === Kontakt-opfordring === */
+/* Kontakt-opfordring start */
 .cta {
   display: grid;
   gap: 32px;
@@ -433,3 +431,15 @@ footer {
     max-height: 520px;
   }
 }
+/* Kontaktopfordring slut*/
+
+/* =========================================================
+   Om mig slut
+   ========================================================= */
+
+/* =========================================================
+   Kontakt mig start
+   ========================================================= */
+
+
+
