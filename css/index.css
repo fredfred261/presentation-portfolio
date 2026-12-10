@@ -1,0 +1,308 @@
+:root{
+    --color-bg:#F2ECCE;
+    --color-bg-alt: #7C9EA6;
+    --color-text:#060606;
+    --color-primary:#D9923B;
+    --color-accent:#D94B18;
+
+    --font-body:"Montserrat", sans-serif;
+    --font-heading:"Source Sans 3", sans-serif;
+}
+
+body{
+    background-color: #F2ECCE;
+}
+
+nav{
+    display: flex;
+    padding: 24px 128px;
+    justify-content: space-between;
+    align-items: center;
+    align-self: stretch;
+    border-bottom: 1px solid #060606;
+    
+}
+
+nav a{
+   text-decoration: none;
+   color:#060606; 
+}
+
+.logo img{
+    width: auto;
+    height: 50px;
+}
+
+.navbar{
+    display: flex;
+    list-style-type: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    justify-content: space-evenly;
+    color:#060606;
+    font-family: "Montserrat";
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    gap: 40px;
+}
+
+.main-titel{
+    color: #060606;
+    font-family: "Montserrat";
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 55,2px;
+    align-self:stretch;
+    padding: 0px 50px;
+}
+
+.under-titel{
+    width:640px;
+    color:#060606;
+    font-family: "Montserrat";
+    font-size:18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 28,8px;
+    padding: 0px 50px;
+}
+
+.home-picture img{
+    display: block;
+    height: 100vh;
+    width: 100vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-self: stretch;
+    padding: 0px 50px;
+    border-radius: 28px;
+}
+/* Om mig start*/
+.about{
+    display: grid;
+    gap: 96px;
+    padding: 48px 24px;
+}
+.eyebrow{
+    font-size: 12px;
+    font-family: "Montserrat";
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+.text-link{
+    display: inline-block;
+    margin-top: 24px;
+    font-family: "Montserrat";
+    font-weight: 700;
+    color: #060606;
+    text-decoration: underline dotted;
+    text-underline-offset: 6px;
+}
+.about-img{
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center 30%;
+    border-radius: 16px;
+}
+.about-text{
+    font-family: "Montserrat";
+    font-size: 18px;
+}
+@media (min-width: 900px){
+    .about{
+        grid-template-columns: 44% 48%;
+        justify-content: space-between;
+        align-items: center;
+        padding: 80px 120px;
+    }
+}
+/* Om mig slut*/
+
+/*Udvalgt projekt start*/
+.chosen-project {
+  background-color: #7C9EA6;
+  padding: 48px 24px;
+}
+
+.eyebrow-project {
+  font-size: 12px;
+  font-family: "Montserrat";
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.chosen-project h2 {
+  margin-bottom: 16px;
+  font-family: "Source Sans 3";
+}
+
+.project-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.project-text {
+  font-size: 18px;
+  font-family: "Montserrat";
+  line-height: 1.6;
+  max-width: 960px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;   /* knappen må ikke blive klemt */
+  background-color: var(--color-bg);
+  border: 1.5px solid var(--color-text);
+  border-radius: 8px;
+  color: var(--color-text);
+  text-decoration: none;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.btn-label {
+  padding: 16px 48px 16px 24px;
+  font-family: "Montserrat";
+}
+
+.btn-arrow {
+  padding: 16px 20px;
+  border-left: 1px dotted var(--color-text);
+  color: var(--color-accent);
+}
+
+.btn:hover,
+.btn:focus-visible {
+  background-color: var(--color-accent);
+  color: var(--color-bg);
+}
+
+.btn:hover .btn-arrow,
+.btn:focus-visible .btn-arrow {
+  color: var(--color-bg);
+}
+
+.product-img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 8 / 5;
+  object-fit: cover;
+  object-position: 50% 50%;
+  border-radius: 24px;
+}
+
+@media (min-width: 900px) {
+  .chosen-project {
+    padding: 80px 120px;
+  }
+
+  .project-intro {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 48px;
+  }
+}
+/*Udvalgt projekt slut*/
+
+/* Færdigheder starter*/
+.skills{
+    display: grid;
+    gap: 96px;
+    padding: 48px 24px;
+}
+.eyebrow-skills{
+    font-size: 12px;
+    font-family: "Montserrat";
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+.skills-text-link{
+    display: inline-block;
+    margin-top: 24px;
+    font-family: "Montserrat";
+    font-weight: 700;
+    color: #060606;
+    text-decoration: underline dotted;
+    text-underline-offset: 6px;
+}
+.skills-img{
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center 30%;
+    border-radius: 16px;
+}
+.skills-text{
+    font-family: "Montserrat";
+    font-size: 18px;
+}
+@media (min-width: 900px) {
+  .skills {
+    grid-template-columns: 48% 44%;   
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 120px;
+  }
+
+  .skills-img {
+    order: -1;   
+  }
+}
+/* Færdigheder slut*/
+
+/* Footer start */
+footer{
+    background-color: #060606;
+    display: flex;
+    padding: 56px 120px;
+    justify-content: space-between;
+    align-items: center;
+    align-self: stretch;
+}
+
+.footer-logo img{
+    width: auto;
+    height: 50px;
+}
+
+.footer-nav{
+    display: flex;
+    list-style-type: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    justify-content: space-evenly;
+    color:#F2ECCE;
+    font-family: "Montserrat";
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    gap: 40px;
+}
+
+.footer-nav a{
+    color: #F2ECCE;
+    text-decoration: none;
+}
+
+.footer-mail{
+    color:#F2ECCE;
+    text-decoration: none;
+}
+/* Footer slut */

@@ -1,0 +1,435 @@
+/* =========================================================
+   Fælles stylesheet for alle sider
+   ========================================================= */
+
+/* === Variabler === */
+:root {
+    --color-bg: #F2ECCE;
+    --color-bg-alt: #7C9EA6;
+    --color-text: #060606;
+    --color-primary: #D9923B;
+    --color-accent: #D94B18;
+
+    --font-body: "Montserrat", sans-serif;
+    --font-heading: "Source Sans 3", sans-serif;
+}
+
+/* === Reset === */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* === Basis === */
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-body);
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+}
+
+/* === Navigation === */
+nav {
+    display: flex;
+    padding: 24px 128px;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--color-text);
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--color-text);
+}
+
+.logo img {
+    width: auto;
+    height: 50px;
+}
+
+.navbar {
+    display: flex;
+    list-style-type: none;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 40px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* === Footer === */
+footer {
+    background-color: var(--color-text);
+    display: flex;
+    padding: 56px 120px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-logo img {
+    width: auto;
+    height: 50px;
+}
+
+.footer-nav {
+    display: flex;
+    list-style-type: none;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 40px;
+    color: var(--color-bg);
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.footer-nav a,
+.footer-mail {
+    color: var(--color-bg);
+    text-decoration: none;
+}
+
+/* === Fælles elementer === */
+
+/* Lille tekst over overskrifter */
+.eyebrow{
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+/* Link med prikket understregning */
+.text-link,
+.skills-text-link {
+    display: inline-block;
+    margin-top: 24px;
+    font-weight: 700;
+    color: var(--color-text);
+    text-decoration: underline dotted;
+    text-underline-offset: 6px;
+}
+
+/* Knap med pil */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;   /* knappen må ikke blive klemt */
+    background-color: var(--color-bg);
+    border: 1.5px solid var(--color-text);
+    border-radius: 8px;
+    color: var(--color-text);
+    text-decoration: none;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.btn-label {
+    padding: 16px 48px 16px 24px;
+}
+
+.btn-arrow {
+    padding: 16px 20px;
+    border-left: 1px dotted var(--color-text);
+    color: var(--color-accent);
+}
+
+.btn:hover,
+.btn:focus-visible {
+    background-color: var(--color-accent);
+    color: var(--color-bg);
+}
+
+.btn:hover .btn-arrow,
+.btn:focus-visible .btn-arrow {
+    color: var(--color-bg);
+}
+
+/* =========================================================
+   Forside
+   ========================================================= */
+
+/* === Hero === */
+.main-titel {
+    font-family: var(--font-body);
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 55.2px;
+    padding: 0 50px;
+}
+
+.under-titel {
+    width: 640px;
+    font-family: var(--font-body);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28.8px;
+    padding: 0 50px;
+}
+
+.home-picture img {
+    height: 100vh;
+    width: 100%;
+    padding: 0 50px;
+    border-radius: 28px;
+}
+
+/* === Om mig + Færdigheder (tekst og billede side om side) === */
+.about,
+.skills {
+    display: grid;
+    gap: 96px;
+    padding: 48px 24px;
+}
+
+.about-text,
+.skills-text {
+    font-size: 18px;
+}
+
+.about-img,
+.skills-img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center 30%;
+    border-radius: 16px;
+}
+
+@media (min-width: 900px) {
+    .about {
+        grid-template-columns: 44% 48%;
+    }
+
+    .skills {
+        grid-template-columns: 48% 44%;
+    }
+
+    .about,
+    .skills {
+        justify-content: space-between;
+        align-items: center;
+        padding: 80px 120px;
+    }
+
+    .skills-img {
+        order: -1;   /* billedet til venstre */
+    }
+}
+
+/* === Udvalgt projekt === */
+.chosen-project {
+    background-color: var(--color-bg-alt);
+    padding: 48px 24px;
+}
+
+.chosen-project h2 {
+    margin-bottom: 16px;
+}
+
+.project-intro {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.project-text {
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 960px;
+}
+
+.product-img {
+    width: 100%;
+    aspect-ratio: 8 / 5;
+    object-fit: cover;
+    object-position: 50% 50%;
+    border-radius: 24px;
+}
+
+@media (min-width: 900px) {
+    .chosen-project {
+        padding: 80px 120px;
+    }
+
+    .project-intro {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 48px;
+    }
+}
+
+/* =========================================================
+   Projekter-siden
+   ========================================================= */
+.projects {
+    padding: 48px 24px;
+}
+
+.projects-header {
+    text-align: center;
+    max-width: 640px;
+    margin: 0 auto 48px;
+}
+
+.projects-header h2 {
+    margin: 12px 0 16px;
+}
+
+.projects-grid {
+    display: grid;
+    gap: 48px;
+}
+
+.project-card-img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 16px;
+    margin-bottom: 24px;
+}
+
+.project-card h3 {
+    margin-bottom: 12px;
+}
+
+@media (min-width: 900px) {
+    .projects {
+        padding: 80px 120px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr 1fr;
+        column-gap: 24px;
+        row-gap: 72px;
+    }
+}
+
+/* =========================================================
+   Individuelle projekter
+   ========================================================= */
+
+
+/* =========================================================
+   Om mig
+   ========================================================= */
+
+
+
+/* Færdigheder start (kort) */
+.skill-cards {
+    background-color: var(--color-bg-alt);
+    padding: 48px 24px;
+}
+
+.skill-cards {
+    margin-bottom: 40px;
+}
+
+.skill-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 16px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.skill-card {
+    background-color: var(--color-bg);
+    border-radius: 16px;
+    padding: 24px 20px;
+}
+
+.skill-icon {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 20px;
+}
+
+.skill-card h3 {
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+}
+
+@media (min-width: 900px) {
+    .skill-cards {
+        padding: 80px 120px;
+    }
+}
+/* Færdigheder slut (kort) */
+
+/* === Kontakt-opfordring === */
+.cta {
+  display: grid;
+  gap: 32px;
+  padding: 48px 24px 0;   /* ingen padding i bunden, så du står på footeren */
+}
+
+.cta h2 {
+  font-size: 32px;
+  line-height: 1.15;
+  margin: 0 0 16px;
+}
+
+.cta-text p {
+  line-height: 1.6;
+  max-width: 440px;
+}
+
+.cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.cta-actions .text-link {
+  margin-top: 0;   /* .text-link har margin-top som standard */
+}
+
+.cta-img {
+  width: auto;
+  max-height: 360px;
+  margin: 0 auto;   /* centrerer billedet */
+}
+
+@media (min-width: 900px) {
+  .cta {
+    grid-template-columns: 1.3fr 1fr;
+    align-items: end;   /* billede og tekst står i bunden */
+    padding: 80px 120px 0;
+  }
+
+  .cta h2 {
+    font-size: 48px;
+  }
+
+  .cta-text {
+    align-self: center;
+    padding-bottom: 205px;   /* løfter teksten op fra footeren */
+  }
+
+  .cta-img {
+    max-height: 520px;
+  }
+}
