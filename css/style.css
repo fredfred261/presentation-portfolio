@@ -192,7 +192,7 @@ footer {
 .skills {
     display: grid;
     gap: 96px;
-    padding: 48px 24px;
+    padding: 0px 24px 48px;
 }
 
 .about-text,
@@ -325,6 +325,63 @@ footer {
    Individuelle projekter
    ========================================================= */
 
+   .double-picture {
+    display: grid;
+    gap: 24px;
+    padding: 0px 24px 48px;
+   }
+
+   .double-picture-img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 16px;
+   }
+
+   .end-of-project {
+    padding: 24px 48px;
+   }
+
+   .end-of-project .project-text {
+    margin-bottom: 32px;
+   }
+
+.foto-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.foto-grid figure { margin: 0; }
+.foto-grid img {
+  width: 100%;
+  aspect-ratio: 3 / 4;     /* ens højformat-felter */
+  object-fit: cover;       /* beskærer i stedet for at strække */
+  border-radius: 28px;     /* samme hjørner som din styletile */
+  display: block;
+}
+.foto-grid figcaption {
+  margin-top: 12px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+@media (max-width: 700px) {
+  .foto-grid { grid-template-columns: 1fr; }  /* under hinanden på mobil */
+}
+
+@media (min-width: 900px) {
+    .double-picture {
+        grid-template-columns: 1fr 1fr;
+        padding: 0 120px 80px;
+    }
+
+    .end-of-project {
+        padding: 80px 120px;
+    }
+}
+
+
 
 /* =========================================================
    Om mig
@@ -440,6 +497,94 @@ footer {
 /* =========================================================
    Kontakt mig start
    ========================================================= */
+
+/* Kontaktformular */
+
+.contact-card {
+    background-color: var(--color-bg-alt);
+    border-radius: 24px;
+    padding: 32px 24px;
+    margin-bottom: 96px;
+}
+
+.contact-card h2 {
+    margin: 0 0 8px;
+}
+
+.form-note {
+    font-size: 14px;
+    margin: 0 0 24px;
+}
+
+.contact-form {
+    display:grid;
+    gap: 24px;
+}
+
+.form-field {
+    display: grid;
+    gap: 8px;
+}
+
+.form-field label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+    font: inherit;
+    font-size: 16px;
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    border: 1.5px solid var(--color-text);
+    border-radius: 8px;
+    padding: 12px 16px;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form input:focus-visible,
+.contact-form textarea:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+}
+
+.btn-dark {
+    background-color: var(--color-text);
+    color: var(--color-bg);
+    border-color: var(--color-text);
+}
+
+.btn-dark .btn-arrow {
+    border-left-color: var(--color-bg)
+}
+
+.contact-form .btn {
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    justify-self: end;
+}
+
+@media (min-width: 900px) {
+    .contact-card {
+        padding: 56px;
+    }
+
+
+.contact-form {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 28px;
+}
+
+.form-field-full,
+.contact-form .btn {
+    grid-column: 1/-1;
+}
+}
 
 
 
