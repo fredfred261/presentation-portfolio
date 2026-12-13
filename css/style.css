@@ -44,9 +44,10 @@ h1, h2, h3 {
 /* === Navigation === */
 nav {
     display: flex;
-    padding: 24px 128px;
-    justify-content: space-between;
+    flex-direction: column;   /* logo over menu */
     align-items: center;
+    gap: 16px;
+    padding: 16px 24px;
     border-bottom: 1px solid var(--color-text);
 }
 
@@ -62,21 +63,37 @@ nav a {
 
 .navbar {
     display: flex;
-    list-style-type: none;
     flex-wrap: wrap;
-    justify-content: space-evenly;
-    gap: 40px;
-    font-size: 18px;
+    justify-content: center;
+    gap: 8px 20px;      /* 8 px mellem linjer, 20 px mellem ord */
+    list-style: none;
+    margin: 0;
+    padding: 0;         /* fjerner browserens indrykning */
+    font-size: 16px;
     font-weight: 500;
 }
 
+@media (min-width: 900px) {
+    nav {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 24px 120px;
+    }
+
+    .navbar {
+        gap: 40px;
+        font-size: 18px;
+    }
+}
 /* === Footer === */
 footer {
     background-color: var(--color-text);
     display: flex;
-    padding: 56px 120px;
-    justify-content: space-between;
+    flex-direction: column;
     align-items: center;
+    gap: 24px;
+    padding: 48px 24px;
+    text-align: center;
 }
 
 .footer-logo img {
@@ -86,12 +103,10 @@ footer {
 
 .footer-nav {
     display: flex;
-    list-style-type: none;
     flex-wrap: wrap;
-    justify-content: space-evenly;
-    gap: 40px;
-    color: var(--color-bg);
-    font-size: 18px;
+    justify-content: center;
+    gap: 12px 24px;
+    font-size: 16px;
     font-weight: 500;
 }
 
@@ -99,6 +114,20 @@ footer {
 .footer-mail {
     color: var(--color-bg);
     text-decoration: none;
+}
+
+@media (min-width: 900px) {
+    footer {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 56px 120px;
+        text-align: left;
+    }
+
+    .footer-nav {
+        gap: 40px;
+        font-size: 18px;
+    }
 }
 
 /* === Fælles elementer === */
@@ -433,7 +462,7 @@ footer {
   border-radius: 16px;
 }
 
-@media (max-width: 700px) {
+@media (min-width: 900px) {
   .foto-grid { grid-template-columns: 1fr; }  /* under hinanden på mobil */
 }
 
