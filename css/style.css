@@ -35,10 +35,12 @@ body {
     background-color: var(--color-bg);
     color: var(--color-text);
     font-family: var(--font-body);
+    line-height: 1.6;
 }
 
 h1, h2, h3 {
     font-family: var(--font-heading);
+    line-height: 1.15;
 }
 
 /* === Navigation === */
@@ -154,6 +156,7 @@ footer {
 /* Knap med pil */
 .btn {
     display: inline-flex;
+    line-height: 1.2;
     align-items: center;
     flex-shrink: 0;   /* knappen må ikke blive klemt */
     background-color: var(--color-bg);
@@ -211,6 +214,11 @@ footer {
   margin: 0;
 }
 
+.hero-text {
+  position: relative;
+  z-index: 1;
+}
+
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
@@ -230,7 +238,7 @@ footer {
   content: "";
   position: absolute;
   bottom: 10%;
-  width: min(85%, 440px);
+  width: min(85%, 320px);
   aspect-ratio: 1;
   border-radius: 50%;
   background-color: var(--color-primary);
@@ -260,6 +268,10 @@ footer {
 
   .hero-img {
     max-height: 600px;
+  }
+
+  .hero-visual::before {
+    width: min(85%, 440px);
   }
 }
 
